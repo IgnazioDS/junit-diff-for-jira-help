@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Checkout rules" tests="4" failures="2">
+    <testcase classname="OrderPolicy" name="lists available delivery options" />
+    <testcase classname="OrderPolicy" name="preserves customer coupon" />
+    <testcase classname="OrderPolicy" name="applies delivery discount to multipart orders">
+      <failure>Expected 0.00; got 5.00</failure>
+    </testcase>
+    <testcase classname="OrderPolicy" name="matches the express delivery threshold">
+      <failure>Threshold mismatch</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

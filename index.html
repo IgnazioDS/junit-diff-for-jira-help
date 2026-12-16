@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Set up JUnit Diff for Jira and compare two JUnit XML reports in a work item.">
+  <title>JUnit Diff for Jira | Help</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><nav aria-label="Help navigation">
+    <a class="brand" href="./"><img src="icon.png" alt="">JUnit Diff for Jira</a>
+    <a href="privacy/">Privacy</a>
+    <a href="#support">Support</a>
+  </nav></header>
+  <main>
+    <h1>Compare test reports in Jira</h1>
+    <p>JUnit Diff compares a baseline and candidate JUnit XML report in a Jira Cloud work item. It shows which tests changed and lets you post the comparison to Activity.</p>
+    <h2>Run a comparison</h2>
+    <ol>
+      <li>Ask a Jira site administrator to install JUnit Diff and start a Marketplace trial or subscription.</li>
+      <li>Open a work item and add the <strong>JUnit Diff</strong> issue panel.</li>
+      <li>Select the earlier XML attachment as the baseline and the newer attachment as the candidate. You can also upload a report directly from your computer.</li>
+      <li>Choose <strong>Compare reports</strong>. Select an outcome to inspect its tests.</li>
+      <li>Choose <strong>Post as Jira comment</strong> to share the evidence with the issue. Find it under <strong>Activity</strong>. You can also copy the evidence to use elsewhere.</li>
+    </ol>
+    <h2>Try sample reports</h2>
+    <p>Attach the <a href="baseline.junit.xml" download>baseline XML</a> and <a href="candidate.junit.xml" download>candidate XML</a> to a Jira issue. Expect one fixed test, one regression, one still passing test, and one inconclusive test.</p>
+    <h2>Reading results</h2>
+    <p>Test identity uses the ordered suite path, test class and test name. A result is inconclusive when a test is missing from either report, is skipped or has a duplicate identity. Both failure and error count as observed failures.</p>
+    <h2>Common questions</h2>
+    <ul>
+      <li><strong>An attachment is missing.</strong> Refresh attachments after uploading. Selectors list current issue attachments whose filenames end in <code>.xml</code>. Each report can be up to 10 MB.</li>
+      <li><strong>Jira denied permission.</strong> Ask your administrator to check your access to the issue and attachments, and your Add Comments permission if you are posting evidence.</li>
+      <li><strong>The comment is too large.</strong> Copy the evidence and share the relevant part as a Jira comment.</li>
+      <li><strong>Jira did not confirm the post.</strong> Check the issue Activity before trying to post the comparison again.</li>
+    </ul>
+    <h2 id="support">Support and security contact</h2>
+    <p>Use <a href="https://ignaziodesantis.com/">the developer’s contact page</a> with the subject <strong>JUnit Diff</strong>. Include the action you tried, the error message, and whether the file was an issue attachment or a local upload. Use synthetic sample XML when sharing examples.</p>
+  </main>
+  <footer><a href="privacy/">Privacy notice</a></footer>
+</body>
+</html>
